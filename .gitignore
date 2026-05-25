@@ -1,0 +1,6 @@
+# CLion / CMake
+cmake-build-*/
+.idea/
+*.o
+*.out
+.DS_Store
